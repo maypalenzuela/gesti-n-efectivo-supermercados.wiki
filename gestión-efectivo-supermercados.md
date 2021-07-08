@@ -1,0 +1,1 @@
+[gestión efectivo supermercados](https://www.prosegur.es/negocios-y-pymes/soluciones-efectivo/supermercados)
